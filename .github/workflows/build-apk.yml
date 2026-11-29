@@ -21,7 +21,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
 
       - name: Prepare Android SDK & Licenses
         run: |
@@ -50,7 +50,6 @@ jobs:
           SDK_DST=$HOME/android-sdk
           export ANDROID_HOME="$SDK_DST"
           export ANDROID_SDK_ROOT="$SDK_DST"
-          echo "sdk.dir=$SDK_DST" > android/local.properties 2>/dev/null || true
 
           mkdir -p www
           if [ -f index.html ]; then
